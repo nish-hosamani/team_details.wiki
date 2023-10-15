@@ -8,7 +8,7 @@
 
 |si.No.|Name|Branch|Place|Photo|
 |------|----|------|-----|-----|
-|1|Nishchal Hosamani|CH|Belgavi|
-|2|Viraj Kadam|ME|Belgavi|
-|3|Pratik Shital Budake|ME|Belavi|
-|4|Roopa Godalkunargi|Cv|Belgavi|
+|1|Nishchal Hosamani|CH|Belagavi|
+|2|Viraj Kadam|ME|Belagavi|
+|3|Pratik Shital Budake|ME|Belagvi|
+|4|Roopa Godalkunargi|Cv|Belagavi|
