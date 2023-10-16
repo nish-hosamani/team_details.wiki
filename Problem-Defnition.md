@@ -47,6 +47,7 @@ To design a mini power generating windmill which can convert kinetic energy to e
 |4|Indicator|
 
 ## Problem Defination 1.2
+The model should able to convert the kinetic energy into electrical energy with the help of DC motor and which then has to be suppplied to the Current converter.
 
 
 
